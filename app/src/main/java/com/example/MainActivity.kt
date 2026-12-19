@@ -248,6 +248,7 @@ fun SuaraNusaApp(vm: SuaraNusaViewModel = viewModel()) {
                                     onSelectThemeMode = vm::setThemeMode,
                                     onToggleAutoSave = vm::setAutoSaveToHistory,
                                     onOpenSystemTtsSettings = vm::openSystemTtsSettings,
+                                    onOpenSupport = vm::openSupport,
                                     onClearAllHistory = vm::clearAllHistory
                                 )
                             }

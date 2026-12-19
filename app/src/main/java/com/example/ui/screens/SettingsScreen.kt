@@ -29,6 +29,7 @@ import androidx.compose.material.icons.rounded.RecordVoiceOver
 import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material.icons.rounded.Storage
 import androidx.compose.material.icons.rounded.WifiOff
+import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -72,6 +73,7 @@ fun SettingsScreen(
     onSelectThemeMode: (ThemeMode) -> Unit,
     onToggleAutoSave: (Boolean) -> Unit,
     onOpenSystemTtsSettings: () -> Unit,
+    onOpenSupport: () -> Unit,
     onClearAllHistory: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -363,6 +365,44 @@ fun SettingsScreen(
                 title = stringResource(R.string.ai_banner_title),
                 message = stringResource(R.string.ai_requires_firebase_notice)
             )
+
+            // Support Card
+            Card(
+                shape = RoundedCornerShape(20.dp),
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+            ) {
+                Column(
+                    modifier = Modifier.padding(16.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.Favorite,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.error
+                        )
+                        Text("Dukung Pengembangan", style = MaterialTheme.typography.titleMedium)
+                    }
+                    Text(
+                        text = "Bantu pengembangan SuaraNusa melalui Sociabuzz Tribe.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    OutlinedButton(
+                        onClick = onOpenSupport,
+                        shape = RoundedCornerShape(12.dp),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Icon(Icons.Rounded.Favorite, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Text("Dukung via Sociabuzz")
+                    }
+                }
+            }
 
             // Storage Card
             Card(

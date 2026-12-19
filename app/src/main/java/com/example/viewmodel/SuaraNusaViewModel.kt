@@ -1,6 +1,7 @@
 package com.example.viewmodel
 
 import android.app.Application
+import android.content.Intent
 import android.net.Uri
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
@@ -620,6 +621,15 @@ class SuaraNusaViewModel(application: Application) : AndroidViewModel(applicatio
 
     fun openSystemTtsSettings() {
         ttsManager.openSystemTtsSettings()
+    }
+
+    fun openSupport() {
+        val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://sociabuzz.com/rumislow/tribe")).apply {
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        }
+        runCatching {
+            getApplication<Application>().startActivity(intent)
+        }
     }
 
     private fun emitMessage(message: String) {
