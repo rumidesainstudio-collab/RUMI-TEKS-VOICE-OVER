@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090b12">
+    <title>SuaraNusa - Studio Suara AI Nusantara</title>
+    <meta name="description" content="Aplikasi Text-to-Speech Bahasa Indonesia dengan suara pria dan wanita, terjemahan, kontrol nada, dan ekspor MP3.">
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #090b12;
+        --panel: #111522;
+        --text: #f7f8ff;
+        --muted: #aeb4c7;
+        --accent: #8b7cff;
+        --accent-2: #43d9c1;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: Inter, "Segoe UI", Arial, sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at 85% 15%, rgba(139, 124, 255, .18), transparent 28rem),
+          radial-gradient(circle at 10% 80%, rgba(67, 217, 193, .10), transparent 24rem),
+          var(--bg);
+      }
+      .shell { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+      nav { display: flex; align-items: center; justify-content: space-between; height: 76px; }
+      .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; }
+      .brand-mark {
+        width: 40px; height: 40px; display: grid; place-items: center;
+        border-radius: 12px; background: linear-gradient(135deg, var(--accent), #5ed6c1);
+        font-size: 20px;
+      }
+      .github {
+        color: var(--text); text-decoration: none; border: 1px solid #282d40;
+        padding: 10px 14px; border-radius: 10px; font-size: 14px;
+      }
+      main { display: grid; grid-template-columns: 1.08fr .92fr; gap: 64px; align-items: center; min-height: calc(100vh - 76px); padding: 54px 0 90px; }
+      .eyebrow { color: var(--accent-2); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: 13px; }
+      h1 { max-width: 700px; margin: 18px 0 20px; font-size: clamp(48px, 7vw, 82px); line-height: .96; letter-spacing: -.055em; }
+      .lead { max-width: 600px; color: var(--muted); font-size: clamp(17px, 2vw, 21px); line-height: 1.65; }
+      .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
+      .button {
+        display: inline-flex; align-items: center; justify-content: center; min-height: 48px;
+        padding: 0 18px; border-radius: 12px; text-decoration: none; font-weight: 800;
+      }
+      .primary { color: #090b12; background: var(--text); }
+      .secondary { color: var(--text); border: 1px solid #30354b; background: rgba(17, 21, 34, .75); }
+      .phone {
+        min-height: 520px; border: 1px solid #292e43; border-radius: 32px;
+        background: linear-gradient(160deg, rgba(23, 28, 45, .96), rgba(11, 13, 22, .96));
+        box-shadow: 0 30px 80px rgba(0, 0, 0, .38); padding: 22px;
+      }
+      .phone-bar { display: flex; justify-content: space-between; color: var(--muted); font-size: 13px; }
+      .wave {
+        height: 190px; display: flex; align-items: center; justify-content: center; gap: 8px;
+        margin: 38px 0 28px; border-radius: 20px; background: rgba(139, 124, 255, .07);
+      }
+      .wave i { display: block; width: 7px; border-radius: 99px; background: linear-gradient(var(--accent-2), var(--accent)); }
+      .wave i:nth-child(1), .wave i:nth-child(9) { height: 35px; }
+      .wave i:nth-child(2), .wave i:nth-child(8) { height: 72px; }
+      .wave i:nth-child(3), .wave i:nth-child(7) { height: 118px; }
+      .wave i:nth-child(4), .wave i:nth-child(6) { height: 88px; }
+      .wave i:nth-child(5) { height: 150px; }
+      .stat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      .stat div { padding: 14px 10px; text-align: center; border-radius: 14px; background: #171b2b; color: var(--muted); font-size: 12px; }
+      .stat b { display: block; color: var(--text); font-size: 15px; margin-bottom: 4px; }
+      @media (max-width: 820px) {
+        main { grid-template-columns: 1fr; gap: 38px; padding-top: 46px; }
+        .phone { min-height: 430px; max-width: 520px; width: 100%; }
+        h1 { font-size: clamp(44px, 16vw, 70px); }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <nav>
+        <div class="brand"><span class="brand-mark">S</span><span>SuaraNusa</span></div>
+        <a class="github" href="https://github.com/rumidesainstudio-collab/RUMI-TEKS-VOICE-OVER">GitHub</a>
+      </nav>
+      <main>
+        <section>
+          <div class="eyebrow">Studio Suara Nusantara</div>
+          <h1>Suara untuk setiap kata.</h1>
+          <p class="lead">Ubah teks menjadi suara natural dengan pilihan suara pria dan wanita, kontrol kecepatan serta nada, dukungan offline, dan ekspor MP3.</p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/rumidesainstudio-collab/RUMI-TEKS-VOICE-OVER#">Lihat Proyek</a>
+            <a class="button secondary" href="https://github.com/rumidesainstudio-collab/RUMI-TEKS-VOICE-OVER/releases">Unduh Rilis</a>
+          </div>
+        </section>
+        <div class="phone" aria-label="Pratinjau aplikasi SuaraNusa">
+          <div class="phone-bar"><span>SuaraNusa</span><span>Offline</span></div>
+          <div class="wave" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <div class="stat">
+            <div><b>Arga</b>Suara pria</div>
+            <div><b>1.0x</b>Kecepatan</div>
+            <div><b>MP3</b>Ekspor</div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
