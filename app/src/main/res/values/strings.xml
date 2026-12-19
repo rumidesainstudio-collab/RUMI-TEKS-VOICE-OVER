@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">SuaraNusa</string>
+    <string name="app_tagline">Studio Suara AI &amp; Offline Nusantara</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_translate">Terjemah</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="offline_mode_on">Offline</string>
+    <string name="offline_mode_off">Lokal + AI</string>
+    <string name="ai_requires_firebase_notice">Fitur AI (terjemahan penuh &amp; suara neural) memerlukan Firebase. Saat ini menampilkan contoh respons offline.</string>
+    <string name="ai_banner_title">Mode Offline Aktif (Tanpa Firebase)</string>
+    <string name="cd_male_voice">Avatar suara pria Arga</string>
+    <string name="cd_female_voice">Avatar suara wanita Nadia</string>
+    <string name="cd_studio_banner">Ilustrasi mikrofon studio SuaraNusa</string>
+    <string name="cd_empty_history">Ilustrasi riwayat audio kosong</string>
+    <string name="cd_play">Putar audio</string>
+    <string name="cd_pause">Jeda audio</string>
+    <string name="cd_stop">Hentikan audio</string>
+    <string name="cd_export_mp3">Simpan sebagai MP3</string>
+    <string name="cd_share">Bagikan audio MP3</string>
+    <string name="cd_delete">Hapus riwayat</string>
+    <string name="cd_favorite">Tandai favorit</string>
+    <string name="cd_swap_language">Tukar bahasa</string>
+    <string name="cd_paste_text">Tempel teks dari papan klip</string>
+    <string name="cd_import_file">Impor file teks (.txt)</string>
+    <string name="cd_clear_text">Kosongkan teks</string>
+</resources>

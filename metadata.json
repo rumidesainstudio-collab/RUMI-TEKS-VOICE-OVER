@@ -1,0 +1,6 @@
+{
+  "name": "SuaraNusa",
+  "description": "Aplikasi Text-to-Speech Bahasa Indonesia natural dengan pilihan suara pria dan wanita, kontrol kecepatan & nada, emosi/vibe, terjemahan multi-bahasa (Eropa, Asia, Jawa, Sunda), simpan MP3, riwayat konversi, dan mode offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
